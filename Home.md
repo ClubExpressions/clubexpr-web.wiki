@@ -16,11 +16,17 @@ Pour tout `a`, `b`, `c`…
 
 `TODO`
 
-## Produits de sommes
+## Produits de sommes ou de différences
+
+Développer vs factoriser
 
 * `(Produit a (Somme b c))` ->
 * `(Produit (Somme a b) (Somme c d))` ->
 * …
+
+## Carré d’une somme ou d’une différence
+
+`TODO`
 
 ## Puissances de produits ou de quotients
 
